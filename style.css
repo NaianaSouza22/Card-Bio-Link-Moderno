@@ -1,0 +1,50 @@
+body{
+    background-image: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+button{
+    background-color: white;
+    width: 200px;
+    height: 50px;
+    border-radius: 50px;
+    margin: 5px;
+}
+
+button:hover{
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+}
+
+.dados{
+    background: rgba(153, 142, 142, 0.253);
+    border: 1px solid white;
+    border-radius: 20px;
+    width: 320px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#conteudo{
+    color: black;
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+h1{
+    color: white;
+    font-family: sans-serif;
+}
+
+img{
+    border-radius: 70%; /* Foto redonda */
+    border: 3px solid white;
+}
